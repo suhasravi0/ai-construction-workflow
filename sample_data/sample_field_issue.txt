@@ -1,0 +1,22 @@
+FIELD ISSUE LOG — 2026-05-04 — Day Shift Walkthrough
+
+Location: Level 2, Grid B-4, between column lines 3 and 4
+Trade affected: Mechanical (rough-in) and Structural
+
+Observation:
+HVAC supply duct (24"x12") shown on M-201 routing through structural
+beam BM-3 at elevation 14'-2". Beam web shows no penetration on
+S-301 framing plan. Mechanical contractor stopped duct rough-in at
+Grid B-3 pending direction.
+
+Drawings checked:
+- A-201 RCP shows ceiling height 11'-0" at this corridor
+- M-201 indicates duct centerline at 14'-2" AFF
+- S-301 shows BM-3 as W18x35 with bottom of beam at 13'-6" AFF
+- No structural penetration detail shown on S-501
+
+Impact if not resolved by Friday:
+- Mechanical rough-in delay (~3 days behind on Level 2)
+- Drywall on Level 2 currently scheduled to start next Tuesday
+
+Asked of: Architect of Record (HKS), Structural EOR (Walter P Moore)
